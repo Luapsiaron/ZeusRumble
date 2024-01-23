@@ -42,7 +42,7 @@
   </PropertyGroup>
   <ItemGroup>
      <Compile Include="Assets\Character\Scripts\BasicBehaviour.cs" />
-     <Compile Include="Assets\Mirror\Scripts\PlayerSetup.cs" />
+     <Compile Include="Assets\Scripts\PlayerSetup.cs" />
      <Compile Include="Assets\Character\Scripts\MoveBehaviour.cs" />
      <Compile Include="Assets\Character\Scripts\AimBehaviourBasic.cs" />
      <Compile Include="Assets\Character\Scripts\FlyBehaviour.cs" />
@@ -65,7 +65,7 @@
      <Folder Include="Assets\Character\Animations\Idle" />
      <None Include="Assets\Mirror\Version.txt" />
      <None Include="Assets\Mirror\Readme.txt" />
-     <Folder Include="Assets\Mirror\Scripts" />
+     <Folder Include="Assets\Scripts" />
      <None Include="Assets\Mirror\Notice.txt" />
      <Folder Include="Assets\Character\Animations\Locomotion" />
      <None Include="Assets\Mirror\Plugins\Mono.Cecil\License.txt" />
