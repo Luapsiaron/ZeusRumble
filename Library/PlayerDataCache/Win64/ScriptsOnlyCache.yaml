@@ -5,8 +5,12 @@ ScriptsOnlyBuild:
     - BasicBehaviour
     - FlyBehaviour
     - MoveBehaviour
+    - PlayerSetup
     - ThirdPersonOrbitCamBasic
+    Mirror.Components.dll:
+    - Mirror.NetworkTransformReliable
     Mirror.Transports.dll:
+    - Mirror.MultiplexTransport
     - kcp2k.KcpTransport
     Mirror.dll:
     - Mirror.NetworkIdentity
@@ -69,23 +73,29 @@ ScriptsOnlyBuild:
     - Class: 114
       Script: {instanceID: 2586}
     - Class: 114
-      Script: {instanceID: 3334}
+      Script: {instanceID: 3156}
     - Class: 114
-      Script: {instanceID: 3354}
+      Script: {instanceID: 3314}
     - Class: 114
-      Script: {instanceID: 4292}
+      Script: {instanceID: 3336}
     - Class: 114
-      Script: {instanceID: 4630}
+      Script: {instanceID: 3356}
     - Class: 114
-      Script: {instanceID: 4758}
+      Script: {instanceID: 4294}
     - Class: 114
-      Script: {instanceID: 4826}
+      Script: {instanceID: 4632}
     - Class: 114
-      Script: {instanceID: 5162}
+      Script: {instanceID: 4760}
     - Class: 114
-      Script: {instanceID: 6276}
+      Script: {instanceID: 4828}
     - Class: 114
-      Script: {instanceID: 8454}
+      Script: {instanceID: 5164}
+    - Class: 114
+      Script: {instanceID: 6278}
+    - Class: 114
+      Script: {instanceID: 7676}
+    - Class: 114
+      Script: {instanceID: 8456}
     - Class: 115
       Script: {instanceID: 0}
     - Class: 134
@@ -507,6 +517,12 @@ ScriptsOnlyBuild:
     assemblyName: Mirror.Examples.dll
     namespaceName: Mirror.Examples.Common
     className: FaceCamera
+  - hash:
+      serializedVersion: 2
+      Hash: f451b1a3e3ceff23557c127c2e4f967a
+    assemblyName: Assembly-CSharp.dll
+    namespaceName: 
+    className: PlayerSetup
   - hash:
       serializedVersion: 2
       Hash: 71bb6a6b6c8f052f948db64c7dd3ca4f

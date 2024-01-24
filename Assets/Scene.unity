@@ -268,6 +268,7 @@ GameObject:
   - component: {fileID: 317999281}
   - component: {fileID: 317999279}
   - component: {fileID: 317999282}
+  - component: {fileID: 317999283}
   m_Layer: 0
   m_Name: NetworkManager
   m_TagString: Untagged
@@ -328,7 +329,7 @@ MonoBehaviour:
   autoConnectClientBuild: 0
   offlineScene: 
   onlineScene: 
-  transport: {fileID: 317999282}
+  transport: {fileID: 317999283}
   networkAddress: localhost
   maxConnections: 5
   disconnectInactiveConnections: 0
@@ -382,6 +383,20 @@ MonoBehaviour:
   debugLog: 0
   statisticsGUI: 0
   statisticsLog: 0
+--- !u!114 &317999283
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 317999277}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 929e3234c7db540b899f00183fc2b1fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  transports:
+  - {fileID: 317999282}
 --- !u!1 &556684187
 GameObject:
   m_ObjectHideFlags: 0

@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 0}
   m_Name: 
   m_EditorClassIdentifier: Unity.Rider.Editor:Packages.Rider.Editor:RiderScriptEditorPersistedState
-  lastWriteTicks: -8584955955641100209
-  manifestJsonLastWriteTicks: -8584956910800893627
+  lastWriteTicks: -8584954921831947412
+  manifestJsonLastWriteTicks: 0

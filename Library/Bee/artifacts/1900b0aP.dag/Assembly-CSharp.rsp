@@ -325,7 +325,7 @@
 "Assets/Character/Scripts/FlyBehaviour.cs"
 "Assets/Character/Scripts/MoveBehaviour.cs"
 "Assets/Character/Scripts/ThirdPersonOrbitCamBasic.cs"
-"Assets/Mirror/Scripts/PlayerSetup.cs"
+"Assets/Scripts/PlayerSetup.cs"
 -langversion:9.0
 
 /deterministic
