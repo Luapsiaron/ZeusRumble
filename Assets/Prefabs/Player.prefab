@@ -5695,7 +5695,7 @@ GameObject:
   - component: {fileID: 8012170769846474787}
   - component: {fileID: -7727856863498220450}
   - component: {fileID: 1937883939}
-  - component: {fileID: 1933868385838533403}
+  - component: {fileID: -6737251033087052293}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -5882,7 +5882,7 @@ MonoBehaviour:
   - {fileID: 8012170769846474787}
   - {fileID: 8012170769172098790}
   - {fileID: 8012170769172098791}
---- !u!114 &1933868385838533403
+--- !u!114 &-6737251033087052293
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -5894,13 +5894,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8ff3ba0becae47b8b9381191598957c8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  syncDirection: 0
+  syncDirection: 1
   syncMode: 0
   syncInterval: 0
   target: {fileID: 8990957317086872041}
   syncPosition: 1
   syncRotation: 1
-  syncScale: 0
+  syncScale: 1
   interpolatePosition: 1
   interpolateRotation: 1
   interpolateScale: 1
@@ -5911,7 +5911,7 @@ MonoBehaviour:
   showOverlay: 0
   overlayColor: {r: 0, g: 0, b: 0, a: 0.5}
   onlySyncOnChange: 1
-  onlySyncOnChangeCorrectionMultiplier: 2
+  onlySyncOnChangeCorrectionMultiplier: 3
   rotationSensitivity: 0.01
   compressRotation: 0
   positionPrecision: 0.01
