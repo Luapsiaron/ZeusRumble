@@ -5696,6 +5696,7 @@ GameObject:
   - component: {fileID: -7727856863498220450}
   - component: {fileID: 1937883939}
   - component: {fileID: -6737251033087052293}
+  - component: {fileID: 3966390391310267825}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -5900,7 +5901,7 @@ MonoBehaviour:
   target: {fileID: 8990957317086872041}
   syncPosition: 1
   syncRotation: 1
-  syncScale: 1
+  syncScale: 0
   interpolatePosition: 1
   interpolateRotation: 1
   interpolateScale: 1
@@ -5916,6 +5917,23 @@ MonoBehaviour:
   compressRotation: 0
   positionPrecision: 0.01
   scalePrecision: 0.01
+--- !u!114 &3966390391310267825
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8614713906140142419}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f6f3bf89aa97405989c802ba270f815, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  clientAuthority: 1
+  animator: {fileID: 5778910954694043788}
 --- !u!1 &8639087828599652589
 GameObject:
   m_ObjectHideFlags: 0

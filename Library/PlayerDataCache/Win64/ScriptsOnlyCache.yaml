@@ -8,7 +8,10 @@ ScriptsOnlyBuild:
     - PlayerSetup
     - ThirdPersonOrbitCamBasic
     Mirror.Components.dll:
+    - Mirror.NetworkAnimator
     - Mirror.NetworkTransformReliable
+    Mirror.Editor.dll:
+    - Mirror.NetworkBehaviourInspector
     Mirror.Transports.dll:
     - Mirror.MultiplexTransport
     - kcp2k.KcpTransport
@@ -86,6 +89,8 @@ ScriptsOnlyBuild:
       Script: {instanceID: 4632}
     - Class: 114
       Script: {instanceID: 4760}
+    - Class: 114
+      Script: {instanceID: 4816}
     - Class: 114
       Script: {instanceID: 4828}
     - Class: 114
